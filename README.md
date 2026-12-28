@@ -64,7 +64,7 @@ Realizar un **Análisis Exploratorio de Datos (EDA)** sobre los registros de ven
 ### Cobertura y Socios
 * **Cobertura:** Mayor peso de **PARTICULAR** (`60,62%` en Colab) frente a **OBRA SOCIAL** (`39,38%`, liderada por **PAMI**). Lo particular se inclina a venta libre/agudos (*Omeprazol*, *Dove*, analgésicos) y obra social a crónicos/receta (*Vanator*, *Aspirina Prevent*).
 * **Socios y pagos:** En el EDA de Colab los socios representan el `16,08%` (`185.994` unidades). Predominan **Efectivo** y **Visa Débito** (con **QR** en locales físicos), con mayor diversificación y promociones bancarias en **Global Centro** y **Global JBJ**, fuerte concentración en efectivo en **Envíos** y participación marginal en **Batitienda**.
-```[cite: 1, 2, 3, 4, 5, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 24, 25, 26, 27, 28, 29, 31, 33, 34, 35]
 
-Solo acordate de cambiar `PEGA_AQUI_TU_ENLACE_EXCEL` por la URL real (y si querés eliminar el archivo vacío `DATA` de tu repo para que no quede suelto)[cite: 36].
+
+
 
