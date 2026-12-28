@@ -19,9 +19,9 @@ Realizar un **Análisis Exploratorio de Datos (EDA)** sobre los registros de ven
 
 | Característica | Detalle |
 | :--- | :--- |
-| **Fuente** | Registros internos del entorno laboral (`DATASET CARMEN TERRANA.xlsx`) |
-| **Notebook** | [Ver Google Colab] |
-| **Archivo exportado** | `DATASET_LIMPIO_CARMEN_TERRANA.csv` (codificación `utf-8-sig`) |
+| **Archivos Excel (enlaces)** | [DATASET CARMEN TERRANA.xlsx](https://drive.google.com/drive/folders/1gJSo5prN7Q5cQTQzidMCy38yt7sGWRce?usp=sharing)  |
+| **Fuente** | Registros internos del entorno laboral |
+| **Notebook** | [Ver Google Colab](https://colab.research.google.com/drive/14AE1sV33VQ-PXrJc94N6cw-0ZHzAW_uH#scrollTo=JVhwyDuKAIJA&printMode=true) |
 | **Dimensiones** | `618.716` filas × `24` columnas originales → `618.716` filas × `14` columnas limpias |
 | **Período analizado** | 1 de agosto de 2025 al 31 de julio de 2026 (12 meses) |
 
@@ -36,7 +36,7 @@ Realizar un **Análisis Exploratorio de Datos (EDA)** sobre los registros de ven
    * Conversión de `PVP` a `float64` (conservando nulos para no sesgar unidades) y mantenimiento de duplicados por múltiples líneas en una misma operación.
    * Normalización de `OBRA SOCIAL` (`0` / `0.0` → `PARTICULAR`) y creación de `FORMA_PAGO_ESTANDAR` (unificación de 36 variantes en 18 categorías).
 3. **EDA y visualización:** Gráficos de líneas, barras, dona interactiva (`Plotly`) y mapas de calor (*heatmaps*) de medios de pago en socios (`df_socios`), filtrados por `RUBRO GENERAL` y `SUCURSAL REAL`.
-4. **Exportación y BI:** Exportación de `df_copia` a CSV para alimentar el **Dashboard de Power BI** con KPIs, segmentadores y tablas cruzadas.
+4. **Exportación y BI:** Exportación de `df_copia` a CSV con codificación `utf-8-sig` para alimentar el **Dashboard de Power BI** con KPIs, segmentadores y tablas cruzadas.
 
 ---
 
@@ -65,4 +65,6 @@ Realizar un **Análisis Exploratorio de Datos (EDA)** sobre los registros de ven
 * **Cobertura:** Mayor peso de **PARTICULAR** (`60,62%` en Colab) frente a **OBRA SOCIAL** (`39,38%`, liderada por **PAMI**). Lo particular se inclina a venta libre/agudos (*Omeprazol*, *Dove*, analgésicos) y obra social a crónicos/receta (*Vanator*, *Aspirina Prevent*).
 * **Socios y pagos:** En el EDA de Colab los socios representan el `16,08%` (`185.994` unidades). Predominan **Efectivo** y **Visa Débito** (con **QR** en locales físicos), con mayor diversificación y promociones bancarias en **Global Centro** y **Global JBJ**, fuerte concentración en efectivo en **Envíos** y participación marginal en **Batitienda**.
 ```[cite: 1, 2, 3, 4, 5, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 24, 25, 26, 27, 28, 29, 31, 33, 34, 35]
+
+Solo acordate de cambiar `PEGA_AQUI_TU_ENLACE_EXCEL` por la URL real (y si querés eliminar el archivo vacío `DATA` de tu repo para que no quede suelto)[cite: 36].
 
